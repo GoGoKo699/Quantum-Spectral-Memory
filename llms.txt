@@ -16,6 +16,7 @@
 - [Operational model](science/model.md): Gaussian normalization, deterministic endpoint codes, retained classical records and half-diamond error.
 - [Spectral law](science/spectral_law.md): scalar occupancy theorem, all-code converse and exact-error boundary.
 - [Several noise directions](science/multiple_noise_directions.md): covariance-weighted joint spectrum, sharp rank dependence and the 151-qubit phase repetition example.
+- [Binary calibration comparison](science/binary_calibration_comparison.md): reuse of the Schur comparison for unknown binary profiles with collective X/Z noise, with four- and six-spin exact benchmarks.
 - [Encoder](science/encoder.md): certified rounding, dynamic programming, coherent rank/unrank, explicit resources and clean workspace.
 - [Examples](science/examples.md): homogeneous limit, exactly specified nondegenerate register and small primitive circuits.
 - [Interpretation](science/interpretation.md): variance rates, order of limits and a separate independent-use capacity corollary.

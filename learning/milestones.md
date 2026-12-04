@@ -180,6 +180,8 @@ The true coupling vector is fixed throughout each storage interval. For calibrat
 
 **Sources.** [Watrous §2.2.2][W2], [§4.1.3][W4]; [spectral law, (S9)](../science/spectral_law.md#lemma-2-a-converse-for-arbitrary-encoding-and-classical-records).
 
+**Transfer exercise.** Factor the conditional binary-profile channel into an output unitary and a Schur multiplier in the relative rotation's eigenbasis. Reuse the matrix comparator to explain the calibration-rate bound in the [Watrous bridge](anchor.md#from-gaussian-phases-to-binary-calibration).
+
 ### M15: The converse for arbitrary encoders and records
 
 **Central question.** Why does the comparator constrain mixed encoders and input-dependent retained records as well as subspace codes?
@@ -371,6 +373,8 @@ The true coupling vector is fixed throughout each storage interval. For calibrat
 **Conceptual connection.** The rank-one law compares storage to a cluster of nearby eigenvalues. In higher rank, endpoint codes can distribute each logical state across many eigenvectors while concealing the logical label from the environment to the accuracy required for recovery.
 
 **Sources.** [Watrous §2.2.2][W2], [§4.1.3][W4]; [rank law and construction](../science/multiple_noise_directions.md); [scientific synthesis](../science/README.md); [specific contribution and limits](../references/related_work.md#what-remains-after-these-comparisons).
+
+**Boundary exercise.** The X/Z generators can have a nonzero commutator, so the shared joint spectrum used here is unavailable. Use the [binary calibration comparison](../science/binary_calibration_comparison.md) to explain why the conditional Schur bound still transfers and why the six-spin shared-message code uses a common endpoint recovery.
 
 [Scientific account](../science/README.md) · [Anchor and bridge](anchor.md) · [Repository overview](../README.md)
 
