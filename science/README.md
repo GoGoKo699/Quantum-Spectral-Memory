@@ -22,6 +22,8 @@ The fixed-weight compiler returns the band isometry and its inverse from the sig
 
 The joint spectral theorem keeps the same endpoint contract. Its converse uses the general Schur-channel comparison. Its attaining family encodes across separated spectral points after controlling a finite approximation of the noise environment, while its finite example uses phase repetition.
 
+The [binary calibration comparison](binary_calibration_comparison.md) applies the comparator after conditioning on two class rotations, extending the calibration-rate converse to a collective X/Z memory. Its finite examples show how class-weight degeneracy, spin multiplicity and common endpoint recovery impose different constraints on codes.
+
 ## Interpretation and boundaries
 
 The [examples](examples.md) compare the homogeneous exact-noiseless limit with a nondegenerate finite register, then connect the construction to executable checks. The [interpretation](interpretation.md) derives a rate bound from spectral variance and explains the difference between finite-time approximate storage and the infinite-time algebra.

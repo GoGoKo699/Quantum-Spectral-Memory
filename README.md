@@ -80,9 +80,14 @@ The upper curve is a conservative converse bound, not the exact optimum. The rig
 | What do concrete spectra and circuits demonstrate? | [Examples](science/examples.md) |
 | How do finite time, exact noiseless sectors and communication capacity differ? | [Consequences and interpretation](science/interpretation.md) |
 | Which ingredients are inherited, and what is the specific contribution? | [Related work](references/related_work.md) and [bibliography](references/references.bib) |
+| What changes when binary couplings are unknown and a collective X field is added? | [Binary calibration comparison](science/binary_calibration_comparison.md) |
 | How can the numerical and circuit checks be reproduced? | [Verification guide](verification/README.md) |
 
 The [science overview](science/README.md) connects the proof dependencies. The independent-use communication-capacity corollary is a separate consequence; it does not add operations inside a storage interval.
+
+## Binary calibration and collective X/Z noise
+
+In the joint study with [Quantum-Memory-Calibration](https://github.com/GoGoKo699/Quantum-Memory-Calibration) and [Inhomogeneous-Collective-Memory](https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory), the Schur comparison bounds storage when the calibration transcript describes an unknown binary coupling profile. At fixed positive storage time, the reliable rate with either Z-only or collective X/Z noise is $`\min\{b,1\}`$ for a budget of $`b`$ calibration bits per spin. For one exact qubit over all six-spin assignments with coupling values $`1,\sqrt{2}`$, the minimum transcript alphabet increases from three messages to eight when the X field is added. The [comparison](science/binary_calibration_comparison.md) gives the four-spin and shared-message benchmarks and links to the proof.
 
 ## Learn the project
 
